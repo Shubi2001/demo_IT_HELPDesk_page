@@ -1,0 +1,6 @@
+{
+  "name": "OpsDesk IT Helpdesk",
+  "description": "Enterprise IT Helpdesk and Support Ticket Management platform for employees, support engineers, and system administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
